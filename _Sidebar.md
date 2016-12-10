@@ -2,7 +2,8 @@
 * Getting Started
 
 # Modules
-* [urlShortener](urlShortener)
+* [InvertScrolling](InvertScrolling)
 * [KeepAlive](KeepAlive)
+* [urlShortener](urlShortener)
 
 # FAQ
