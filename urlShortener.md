@@ -1,4 +1,4 @@
-Author: [Oliver Lipkau](https://github.com/lipkau)
+Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: [Chris](https://github.com/ChrisS85) / [7plus](https://github.com/7plus/7plus)
 
 ## Description
@@ -7,8 +7,8 @@ This module allow you to shorten a long and unreadable URL into a "short URL" by
 You can choose the best fitting _hotkey_ to your daily use in the **a2's UI**. When you press this _hotkey_ and have a URL in your clipboard (Copied it <kbd>ctrl</kbd>+<kbd>c</kbd>), this module will convert this URL into a short form by using the service selected and will replace the clipboard content with this "short URL" and thus allowing you to paste it (<kbd>ctrl</kbd>+<kbd>v</kbd>) wherever you need it.
 
 #### Default Settings
-* _Hotkey_: <kbd>win</kbd>+<kbd>s</kbd>
-* Service: goo.gl
+* Hotkey: <kbd>win</kbd>+<kbd>s</kbd>
+* Service: _goo.gl_
 
 #### Workflow
 1. select the long URL with the cursor
