@@ -6,5 +6,6 @@
 * [InvertScrolling](InvertScrolling)
 * [KeepAlive](KeepAlive)
 * [urlShortener](urlShortener)
+* [VolumeManager](VolumeManager)
 
 # FAQ
