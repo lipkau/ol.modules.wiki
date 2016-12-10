@@ -1,4 +1,3 @@
-# Module: urlShortener
 Author: [Oliver Lipkau](https://github.com/lipkau)
 Thanks to: [Chris](https://github.com/ChrisS85) / [7plus](https://github.com/7plus/7plus)
 
