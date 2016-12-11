@@ -10,8 +10,7 @@ Flexible & easy-to-use volume manager.
 Use your mouse wheel to increase, decrease, mute or unmute your system's volume when hovering the taskbar with the cursor.
 * **Comprehensible notification window.**  
 Choose if you want a hovering notification window with the current system's volume, or not.  
-![Notification Window](images/VolumeManager_VolumeBar.png)  
-![Muted Notification Window](images/VolumeManager_VolumeBarMuted.png)
+![Notification Window](images/VolumeManager_VolumeBar.png) ![Muted Notification Window](images/VolumeManager_VolumeBarMuted.png)
 * **Customize volume keyboard key.**  
 Hijack the functionality of the keyboard's volume keys (<kbd>volume up</kbd>, <kbd>volume down</kbd>, <kbd>mute toggle</kbd>) in order to impose the module's settings (step size, notification window).
 * **Make your own key bindings.**  
