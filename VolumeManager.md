@@ -1,7 +1,7 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: [Chris](https://github.com/ChrisS85) / [7plus](https://github.com/7plus/7plus)
 
-![VolumeManager](https://github.com/lipkau/ol.modules/wiki/VolumeManager_Overview.png)
+![VolumeManager](https://github.com/lipkau/ol.modules/wiki/images/VolumeManager_Overview.png)
 
 ## Description
 Flexible & easy-to-use volume manager.
