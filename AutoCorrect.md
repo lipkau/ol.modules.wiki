@@ -1,7 +1,7 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: Jim Biancolo and Wikipedia's Lists of Common Misspellings / [AHK help files](https://www.autohotkey.com/download/AutoCorrect.ahk)
 
-![AutoCorrect](../images/AutoCorrect_Overview.png)
+![AutoCorrect](images/AutoCorrect_Overview.png)
 
 ## Description
 Expandable collection of corrections of common misspellings.
