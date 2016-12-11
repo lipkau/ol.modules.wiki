@@ -1,6 +1,6 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 
-![KeepAlive](https://github.com/lipkau/ol.modules/wiki/images/KeepAlive_Overview.png)
+![KeepAlive](../images/KeepAlive_Overview.png)
 
 ## Description
 It is quite frustrating when you are presenting something on your computer _(ie: Powerpoint presentation with some great animation 👍 )_ and then that ScreenSaver kicks in; then you have to unlock the computer again...  

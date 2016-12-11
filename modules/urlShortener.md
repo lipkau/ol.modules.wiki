@@ -1,7 +1,7 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: [Chris](https://github.com/ChrisS85) / [7plus](https://github.com/7plus/7plus)
 
-![urlShortener](https://github.com/lipkau/ol.modules/wiki/images/urlShortener_Overview.png)
+![urlShortener](../images/urlShortener_Overview.png)
 
 ## Description
 This module allow you to shorten a long and unreadable URL into a "short URL" by hitting just one key combination.
