@@ -2,10 +2,10 @@
 * Getting Started
 
 # Modules
-* [AutoCorrect](modules/AutoCorrect)
-* [InvertScrolling](modules/InvertScrolling)
-* [KeepAlive](modules/KeepAlive)
-* [urlShortener](modules/urlShortener)
-* [VolumeManager](modules/VolumeManager)
+* [AutoCorrect](AutoCorrect)
+* [InvertScrolling](InvertScrolling)
+* [KeepAlive](KeepAlive)
+* [urlShortener](urlShortener)
+* [VolumeManager](VolumeManager)
 
 # FAQ
