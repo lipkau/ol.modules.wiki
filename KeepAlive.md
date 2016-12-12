@@ -1,6 +1,6 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 
-![KeepAlive](images/KeepAlive_Overview.png)
+[![KeepAlive][1]][2]
 
 ## Description
 It is quite frustrating when you are presenting something on your computer _(ie: Powerpoint presentation with some great animation 👍 )_ and then that ScreenSaver kicks in; then you have to unlock the computer again...  
@@ -16,3 +16,6 @@ Only when it reaches the value defined in the _a2 UI_, it will activate and deac
 * Interval: _10 minutes_
 * Pause/Resume hotkey: <kbd>win</kbd>+<kbd>F12</kbd>
 * Enabled by default: _activated_
+
+[1]: images/thumbnail/KeepAlive_Overview.png
+[2]: images/KeepAlive_Overview.png
