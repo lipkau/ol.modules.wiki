@@ -7,6 +7,9 @@ Thanks to: Jim Biancolo and Wikipedia's Lists of Common Misspellings / [AHK help
 Expandable collection of corrections of common misspellings.
 Don't bother about common typos anymore. This module automatically correct every spelling of `knwo` to `know`.
 
+#### Demo
+![AutoCorrect Demo](images/AutoCorrect_Demo.gif)
+
 #### Default Settings
 * AUto-COrrect TWo COnsecutive CApitals
   + Enabled: _yes_
