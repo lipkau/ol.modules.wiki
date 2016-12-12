@@ -1,7 +1,7 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: [Chris](https://github.com/ChrisS85) / [7plus](https://github.com/7plus/7plus)
 
-![urlShortener](images/urlShortener_Overview.png)
+[![urlShortener][1]][2]
 
 ## Description
 This module allow you to shorten a long and unreadable URL into a "short URL" by hitting just one key combination.
@@ -29,3 +29,6 @@ _Currently `bit.ly` is not supported by this module, as it requires the user to 
 
 ## Cross-Dependencies & Enhancements
 * This module supports the a2's Proxy Settings (**add link to documentation, once it is available**)
+
+[1]: images/thumbnail/urlShortener_Overview.png
+[2]: images/urlShortener_Overview.png
