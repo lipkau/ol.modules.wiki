@@ -11,7 +11,7 @@ This module is supposed to provide help with common problems when typing.
 As it is common to hit the second letter before releasing the <kbd>SHIFT</kbd> key, this automatically fixes two consecutive capital letters.  
 This has some drawbacks:
 
-  > It will fix two lettered words that were supposed to be upper case (ie: `this OR that`)
+  > It will fix two lettered words that were supposed to be upper case (ie: `this OR that`)  
   > It is controlled by a timer, so this also gets "fixed": `IfEqual` --> `Ifequal`
 
   [![AutoCorrect][3]][4]  
