@@ -21,14 +21,14 @@ This has some drawbacks:
 Vast collection of corrections of common misspellings.  
 Don't bother about common typos anymore. This module automatically correct every spelling of `knwo` to `know`.
 
-[![AutoCorrect][5]][6]  
-_Click on the image to enlarge_
+  [![AutoCorrect][5]][6]  
+  _Click on the image to enlarge_
 
 * **Append with custom entries**  
 Add your own corrections to the collection by pressing a _hotkey_.
 
-[![AutoCorrect][7]][8]  
-_Click on the image to enlarge_
+  [![AutoCorrect][7]][8]  
+  _Click on the image to enlarge_
 
 #### Default Settings
 * AUto-COrrect TWo COnsecutive CApitals
