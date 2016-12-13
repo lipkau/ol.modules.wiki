@@ -39,9 +39,9 @@ _Click on the image to enlarge_
 
 [1]: images/thumbnail/AutoCorrect_Overview.png
 [2]: images/AutoCorrect_Overview.png
-[3]: images/thumbnail/AutoCorrect_Demo_TWoCApitals.png
-[4]: images/AutoCorrect_Demo_TWoCApitals.png
-[5]: images/thumbnail/AutoCorrect_Demo_Typos.png
-[6]: images/AutoCorrect_Demo_Typos.png
-[7]: images/thumbnail/AutoCorrect_Demo_AppendCustom.png
-[8]: images/AutoCorrect_Demo_AppendCustom.png
+[3]: images/thumbnail/AutoCorrect_Demo_TWoCApitals.gif
+[4]: images/AutoCorrect_Demo_TWoCApitals.gif
+[5]: images/thumbnail/AutoCorrect_Demo_Typos.gif
+[6]: images/AutoCorrect_Demo_Typos.gif
+[7]: images/thumbnail/AutoCorrect_Demo_AppendCustom.gif
+[8]: images/AutoCorrect_Demo_AppendCustom.gif
