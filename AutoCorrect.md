@@ -2,7 +2,7 @@ Author: [Oliver Lipkau](https://github.com/lipkau)
 Thanks to: Jim Biancolo and Wikipedia's Lists of Common Misspellings / [AHK help files](https://www.autohotkey.com/download/AutoCorrect.ahk)
 
 [![AutoCorrect][1]  
-_Click on the image to enlarge_][2]
+_Click on the image to enlarge_ ![link][9]][2]
 
 ## Description
 This module is supposed to provide help with common problems when typing.
@@ -46,3 +46,4 @@ Add your own corrections to the collection by pressing a _hotkey_.
 [6]: images/AutoCorrect_Demo_Typos.gif
 [7]: images/thumbnail/AutoCorrect_Demo_AppendCustom.gif
 [8]: images/AutoCorrect_Demo_AppendCustom.gif
+[9]: images/link_16.png
