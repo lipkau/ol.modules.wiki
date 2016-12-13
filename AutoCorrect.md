@@ -2,21 +2,46 @@ Author: [Oliver Lipkau](https://github.com/lipkau)
 Thanks to: Jim Biancolo and Wikipedia's Lists of Common Misspellings / [AHK help files](https://www.autohotkey.com/download/AutoCorrect.ahk)
 
 [![AutoCorrect][1]][2]
+_Click on the image to enlarge_
 
 ## Description
-Expandable collection of corrections of common misspellings.
+This module is supposed to provide help with common problems when typing.
+
+* **AUto-COrrect TWo COnsecutive CApitals**  
+As it is common to hit the second letter before releasing the <kbd>SHIFT</kbd> key, this automatically fixes two consecutive capital letters.  
+This has some drawbacks:
+> It will fix two lettered words that were supposed to be upper case (ie: `this OR that`)
+> It is controlled by a timer, so this also gets "fixed": `IfEqual` --> `Ifequal`
+
+[![AutoCorrect][3]][4]
+_Click on the image to enlarge_
+
+* **Extensive collection of typos**  
+Vast collection of corrections of common misspellings.  
 Don't bother about common typos anymore. This module automatically correct every spelling of `knwo` to `know`.
 
-#### Demo
-![AutoCorrect Demo](images/AutoCorrect_Demo.gif)
+[![AutoCorrect][5]][6]
+_Click on the image to enlarge_
+
+* **Append with custom entries**  
+Add your own corrections to the collection by pressing a _hotkey_.
+
+[![AutoCorrect][7]][8]
+_Click on the image to enlarge_
 
 #### Default Settings
 * AUto-COrrect TWo COnsecutive CApitals
   + Enabled: _yes_
   + Chars to be corrected: _abcdefghijklmnopqrstuvwxyz_
 * Custom Entries
-  + Hotkey: <kbd>win</kbd>+<kbd>H</kbd>
+  + Hotkey: <kbd>WIN</kbd>+<kbd>H</kbd>
   + Auto Reload: _off_
 
 [1]: images/thumbnail/AutoCorrect_Overview.png
 [2]: images/AutoCorrect_Overview.png
+[3]: images/thumbnail/AutoCorrect_Demo_TWoCApitals.png)
+[4]: images/AutoCorrect_Demo_TWoCApitals.png
+[5]: images/thumbnail/AutoCorrect_Demo_Typos.png
+[6]: images/AutoCorrect_Demo_Typos.png
+[7]: images/thumbnail/AutoCorrect_Demo_AppendCustom.png
+[8]: images/AutoCorrect_Demo_AppendCustom.png
