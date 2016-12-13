@@ -1,8 +1,8 @@
 Author: [Oliver Lipkau](https://github.com/lipkau)  
 Thanks to: Jim Biancolo and Wikipedia's Lists of Common Misspellings / [AHK help files](https://www.autohotkey.com/download/AutoCorrect.ahk)
 
-[![AutoCorrect][1]][2]  
-_Click on the image to enlarge_
+[![AutoCorrect][1]  
+_Click on the image to enlarge_][2]
 
 ## Description
 This module is supposed to provide help with common problems when typing.
@@ -14,21 +14,21 @@ This has some drawbacks:
   > - It will fix two lettered words that were supposed to be upper case (ie: `this OR that`)  
   > - It is controlled by a timer, so this also gets "fixed": `IfEqual` --> `Ifequal`
 
-  [![AutoCorrect][3]][4]  
-  _Click on the image to enlarge_
+  [![AutoCorrect][3]  
+  _Click on the image to enlarge_][4]
 
 * **Extensive collection of typos**  
 Vast collection of corrections of common misspellings.  
 Don't bother about common typos anymore. This module automatically correct every spelling of `knwo` to `know`.
 
-  [![AutoCorrect][5]][6]  
-  _Click on the image to enlarge_
+  [![AutoCorrect][5]  
+  _Click on the image to enlarge_][6]
 
 * **Append with custom entries**  
 Add your own corrections to the collection by pressing a _hotkey_.
 
-  [![AutoCorrect][7]][8]  
-  _Click on the image to enlarge_
+  [![AutoCorrect][7]  
+  _Click on the image to enlarge_][8]
 
 #### Default Settings
 * AUto-COrrect TWo COnsecutive CApitals
